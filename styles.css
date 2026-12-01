@@ -1,0 +1,16 @@
+:root {
+  color-scheme: light;
+  color: #192a25;
+  background: #f4f2e9;
+  font-family: system-ui, sans-serif;
+}
+body { margin: 0; }
+main { width: min(90%, 45rem); margin: 4rem auto; }
+header { border-bottom: 1px solid #b2bdb5; padding-bottom: 1.5rem; }
+.eyebrow { color: #3c584c; font-size: .85rem; letter-spacing: .09em; text-transform: uppercase; }
+h1 { margin: .3rem 0; font-family: Georgia, serif; font-size: clamp(2.8rem, 8vw, 5.5rem); }
+.intro { font-size: 1.15rem; max-width: 36rem; line-height: 1.55; }
+section { margin-top: 2rem; }
+dl div { margin: 1rem 0; background: #fffdf6; border-left: 3px solid #578371; padding: 1rem; }
+dt { font-weight: 680; }
+dd { margin: .35rem 0 0; line-height: 1.5; }
